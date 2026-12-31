@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout | Wangian Bilik Untuk Lelaki</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Marcellus&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html" data-store></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="index.html#koleksi">Koleksi Produk</a>
+    <a class="cart-link" href="index.html#cart" aria-label="Troli">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1 13H6L5 8zM9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <b id="count">0</b>
+    </a>
+  </nav>
+</header>
+<main class="wrap">
+  <h1>Checkout</h1>
+  <p id="empty" hidden>Troli anda kosong. <a href="index.html#koleksi">Pilih produk</a></p>
+  <form id="form" class="checkout">
+    <div>
+      <h2>Maklumat penghantaran</h2>
+      <label>Kawasan penghantaran
+        <select name="area" required>
+          <option value="">Pilih kawasan</option>
+          <option value="penang">Pulau Pinang</option>
+          <option value="sp">Sungai Petani / Kuala Muda</option>
+        </select>
+      </label>
+      <p id="areaNote" class="note">Kami hanya menghantar ke dua kawasan ini.</p>
+<label>Nama penuh<input name="name" required autocomplete="name"></label>
+<label>Nombor telefon WhatsApp<input name="phone" required type="tel" autocomplete="tel"></label>
+<label>Alamat penghantaran penuh<textarea name="address" rows="3" required></textarea></label>
+<label>Poskod<input name="postcode" required inputmode="numeric" maxlength="5"></label>
+<label>Bandar<input name="city" required ></label>
+<label>Negeri<input name="state" required readonly></label>
+
+      <h2>Pembayaran</h2>
+      <label class="radio"><input type="radio" name="pay" value="DuitNow QR" required> DuitNow QR</label>
+      <label class="radio"><input type="radio" name="pay" value="Bank Transfer"> Bank Transfer</label>
+      <div id="qr" class="pay" hidden></div>
+      <div id="bank" class="pay" hidden></div>
+    </div>
+    <div class="summary">
+      <h2>Ringkasan pesanan</h2>
+      <div id="lines"></div>
+      <div class="row"><span>Subtotal</span><span id="subtotal"></span></div>
+      <div class="row"><span>Caj penghantaran</span><span id="ship"></span></div>
+      <div class="row total"><span>Jumlah keseluruhan</span><strong id="total"></strong></div>
+      <p id="error" class="error" role="alert"></p>
+      <button class="btn">CONFIRM PAYMENT VIA WHATSAPP</button>
+      <p class="note">Lampirkan screenshot atau resit pembayaran dalam WhatsApp. Pesanan hanya disahkan selepas penjual menyemak pembayaran dan memberikan pengesahan.</p>
+    </div>
+  </form>
+</main>
+<footer><p data-store></p><p id="contact"></p></footer>
+<a id="wa" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+<script src="config.js"></script>
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

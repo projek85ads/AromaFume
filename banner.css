@@ -1,0 +1,40 @@
+.stage{background:linear-gradient(135deg,#2b2b2b,#111 45%,#000);padding:46px 1.6% 0}
+.hero{display:grid;grid-template-columns:minmax(0,1748fr) minmax(0,731fr);gap:9px}
+.slider,.promo{position:relative;overflow:hidden;border-radius:10px;background:#333 center/cover}
+.slider{aspect-ratio:1748/708;container-type:inline-size;touch-action:pan-y}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 36% 0 5.5%;background:center/cover;opacity:0;visibility:hidden;transform:translateX(var(--from,40px));transition:opacity .6s,transform .6s,visibility .6s}
+.slide.on{opacity:1;visibility:visible;transform:none}
+.slide.center{align-items:center;text-align:center;padding:0 12%}
+.slide.right{align-items:flex-end;text-align:right;padding:0 7% 0 36%}
+.slide h2{font-size:4.2cqw;line-height:1.1;text-transform:uppercase}
+.points{display:flex;gap:3cqw;margin-top:3cqw;font-size:1.3cqw;text-transform:uppercase}
+.points b{display:block;font-size:2.4cqw;line-height:1}
+.slide p{margin-top:2.6cqw;max-width:42em;font-size:1.4cqw;line-height:1.5;color:#ddd}
+.cta{margin-top:2cqw;background:#fff;color:#111;padding:.7em 1.6em;border-radius:30px;text-decoration:none;font-weight:700;font-size:max(12px,1.3cqw)}
+.circle{position:absolute;right:5%;top:15%;width:24%;aspect-ratio:1;border-radius:50%;border:3px solid #1b6fa8;background:#555 center/cover;display:grid;place-items:center;font-size:12px;color:#ddd}
+.arrow{position:absolute;top:50%;translate:0 -50%;width:36px;height:36px;border-radius:50%;border:0;background:#0008;color:#fff;font-size:22px;cursor:pointer;opacity:0;transition:opacity .3s}
+.slider:hover .arrow,.arrow:focus-visible{opacity:1}
+@media(hover:none){.arrow{opacity:1}}
+.prev{left:8px}.next{right:8px}
+.dots{position:absolute;bottom:8px;left:60px;right:60px;display:flex;justify-content:center;gap:10px}
+.dots button{width:14px;height:14px;padding:0;border-radius:50%;border:4px solid transparent;background:#fff7 padding-box;cursor:pointer}
+.dots button[aria-current="true"]{border:2px solid #000;background:#fff;box-shadow:0 0 0 1px #fff}
+.side{display:grid;grid-template-rows:1fr 1fr;gap:9px}
+.promo{color:#111;text-decoration:none;text-align:right;padding:5% 5% 0 35%;min-height:0;background-color:#eef4fc}
+.promo h3{font-size:clamp(15px,1.7vw,24px);line-height:1.2}
+.promo span{display:block;font-size:12px;margin-top:4px}
+.promo i{position:absolute;right:5%;bottom:8%;font-style:normal;font-size:40px;line-height:1}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:38px 0 46px;list-style:none}
+.features li{display:flex;gap:10px;align-items:center;justify-content:center;font-size:14px}
+.features svg{flex:none;width:24px;height:24px;fill:none;stroke:#fff;stroke-width:1.4}
+.features b{display:block;font-weight:400}.features small{color:#999}
+a:focus-visible,button:focus-visible{outline:2px solid #c9ab74}
+@media(max-width:900px){.stage{padding:12px 12px 0}.hero{grid-template-columns:minmax(0,1fr)}.side{grid-template-rows:none;grid-template-columns:1fr 1fr}.promo{aspect-ratio:731/344}.features{grid-template-columns:1fr 1fr}.features li{justify-content:flex-start}}
+@media(max-width:600px){header nav{gap:18px}.side{grid-template-columns:1fr}.slider{aspect-ratio:4/5}.slide,.slide.center,.slide.right{padding:0 24px;align-items:center;text-align:center;justify-content:flex-start;padding-top:36px}.slide h2{font-size:8cqw}.points{font-size:2.6cqw}.points b{font-size:4.8cqw}.slide p{font-size:13px}.circle{top:auto;bottom:40px;right:auto;left:32%;width:36%}.slide:has(.circle) p{display:none}}
+@media(prefers-reduced-motion:reduce){.slide{transition:none}}
+#koleksi{max-width:none;background:#000;color:#fff;padding-left:max(5%,calc((100% - 1100px)/2));padding-right:max(5%,calc((100% - 1100px)/2))}
+#koleksi>h2{text-align:center;font:200 clamp(28px,3vw,38px) Lato,sans-serif}
+#koleksi .img{background:#1c1c1c;color:#999}
+#koleksi .card p{color:#aaa}
+#koleksi .btn{background:#fff;color:#000;border-color:#fff}
+.stage{color:#fff;font-family:Lato,"Helvetica Neue",Arial,sans-serif}.stage h2,.stage h3{font-family:inherit;font-weight:700}.stage h2{margin:0}
